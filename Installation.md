@@ -31,6 +31,12 @@ You can pull the latest image with this command:
 docker pull ghcr.io/barulicm/olympus:latest
 ```
 
+When running the docker image, make sure to publish exposed ports.
+
+```shell
+docker run -P ghcr.io/barulicm/olympus
+```
+
 # Running From Zip
 
 Supports Windows and Linux and allows running without installing.
