@@ -5,7 +5,7 @@ Olympus is a browser-based application. You run the Olympus server on one comput
 
 # 1. Start Server
 
-How to start the server depends on your installation method. Refer back to the [Installation](wiki/Installation.md) page for details.
+How to start the server depends on your installation method. Refer back to the [Installation](wiki/Installation) page for details.
 
 # 2. Open Control Page
 
