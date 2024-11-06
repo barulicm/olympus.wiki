@@ -16,4 +16,4 @@ You can view the current scoring results by clicking "Results" in the navigation
 
 # Editing Saved Scores
 
-You can edit scores by entering the team details page for the team in question. See [Managing Teams](wiki/Managing-Teams) for more information.
+You can edit scores by entering the team details page for the team in question. See [Managing Teams](Managing-Teams) for more information.

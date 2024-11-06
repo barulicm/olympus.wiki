@@ -6,7 +6,7 @@ To open the display page, click "Display" in the navigation links at the top of 
 
 You can control what shows up on the display with the "Display" group of controls on the control page.
 
-Use the "Show Timer" checkbox to show or hide the timer in the display. See [Using The Timer](wiki/Using-The-Timer) for more details on the timer.
+Use the "Show Timer" checkbox to show or hide the timer in the display. See [Using The Timer](Using-The-Timer) for more details on the timer.
 
 Use the "Display State" drop down to choose what to show on the display. You can choose one of the following:
 * **Show Scores** shows the team list with scores and ranks.
