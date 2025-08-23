@@ -3,7 +3,7 @@ Olympus can be installed in a variety of ways and supports multiple operating sy
 # Windows Installer
 
 1. Go to the [latest release page](https://github.com/barulicm/olympus/releases/latest).
-1. Download Olympus-VERSION-win64.exe from the Assets list.
+1. Download Olympus_VERSION_x64-setup.exe from the Assets list.
 1. Double click the installer in your downloads folder to run it.
 1. Follow the instructions in the installation wizard to complete installation.
 1. Once installation is complete, you can run Olympus from the applications list of your start menu.
@@ -13,10 +13,10 @@ Olympus can be installed in a variety of ways and supports multiple operating sy
 Supports Debian-based Linux systems.
 
 1. Go to the [latest release page](https://github.com/barulicm/olympus/releases/latest).
-1. Download Olympus-VERSION-Linux.deb from the Assets list.
+1. Download Olympus_VERSION_amd64.deb from the Assets list.
 1. Install the Debian package, replacing VERSION in the command below with the version number of your downloaded installer.
    ```bash
-   sudo dpkg -i ./Olympus-VERSION-Linux.deb
+   sudo dpkg -i ./Olympus_VERSION_amd64.deb
    ```
 1. One installation is complete, you can run Olympus with the `olympus` command.
 
