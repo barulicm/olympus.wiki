@@ -18,7 +18,7 @@ Supports Debian-based Linux systems.
    ```bash
    sudo dpkg -i ./Olympus_VERSION_amd64.deb
    ```
-1. One installation is complete, you can run Olympus with the `olympus` command.
+1. Once installation is complete, you can run Olympus with the `olympus` command.
 
 # Docker
 Supports most operating systems, but only recommended for users already familiar with running Docker containers.
@@ -36,12 +36,3 @@ When running the docker image, make sure to publish exposed ports.
 ```shell
 docker run -P ghcr.io/barulicm/olympus
 ```
-
-# Running From Zip
-
-Supports Windows and Linux and allows running without installing.
-
-1. Go to the [latest release page](https://github.com/barulicm/olympus/releases/latest).
-1. Download the zip file for your operating system from the Assets list.
-1. Extract the contents of the zip file on your computer.
-1. Run the Olympus executable within the extracted zip folder.
